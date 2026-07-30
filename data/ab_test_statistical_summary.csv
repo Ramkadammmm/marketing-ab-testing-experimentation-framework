@@ -1,0 +1,13 @@
+Metric,Control,Treatment
+Sample Size (Users),24983,25017
+Conversions,1154,1424
+Conversion Rate (%),4.62%,5.69%
+Absolute Lift (%),-,+1.07%
+Relative Lift (%),-,+23.23%
+Z-Score,-,5.4249
+P-Value (Z-Test),-,5.800003e-08
+95% CI Lower,-,+0.69%
+95% CI Upper,-,+1.46%
+Statistically Significant?,-,YES (p < 0.05)
+ARPU ($),$8.93,$10.73
+ARPU P-Value,-,1.362174e-05
